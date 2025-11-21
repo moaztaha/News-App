@@ -59,6 +59,7 @@ function NavBar({ setArticles }) {
           {links.map((link) => {
             return (
               <Link
+                key={link}
                 to={`/${link.toLowerCase()}`}
                 className="text-gray-700 dark:text-gray-200
                 dark:hover:text-white hover:text-blue-900 transition
